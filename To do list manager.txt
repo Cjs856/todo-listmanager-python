@@ -1,0 +1,29 @@
+# to do list manager #
+import time
+print('TO DO LIST MANAGER')
+
+todolist=[]
+
+def printlist():
+    for item in todolist:
+        print(item)
+
+while True:
+    user=input('Do you want to view, add or remove the list: ')
+    if user=='add':
+        time.sleep(1)
+        item=input('What item do you want to add?')
+        todolist.append(item)
+        printlist()
+        time.sleep(1)
+    elif user=='remove':
+        time.sleep(1)
+        item=input('What item do you want to remove?')
+        todolist.remove(item)
+        printlist()
+    elif user=='view':
+        time.sleep(1)
+        print(todolist)
+    else:
+        time.sleep(1)
+        print(f'the item was not recognized. kindly try again')
